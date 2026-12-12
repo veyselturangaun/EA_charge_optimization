@@ -101,7 +101,9 @@ The outputs are written to `paper_outputs/generated/` (LaTeX tables and number m
 
 ## Citation
 
-If you use this code, please cite the article above. A DOI of this archived version will be added here.
+If you use this code, please cite the article above and the archived code:
+
+> V. Turan, A. M. Vural, *Code and results of grid-aware long-term planning of electric vehicle charging stations with heterogeneous charging powers and vehicle-to-grid*, Zenodo, 2026. https://doi.org/10.5281/zenodo.25127029 (all versions; the version used in the article is v1.0.0, https://doi.org/10.5281/zenodo.25127030)
 
 ## License
 
