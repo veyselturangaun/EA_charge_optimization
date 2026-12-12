@@ -1,0 +1,9 @@
+# raw charging-session data (download from the city portals, see README.md)
+California_dataset.csv
+Colorado_dataset.csv
+# outputs of new runs and of the table scripts
+results_v2/
+paper_outputs/
+__pycache__/
+*.pyc
+venv/

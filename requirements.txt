@@ -1,0 +1,9 @@
+# Versions used to produce the results of the article (Python 3.8.10).
+numpy==1.24.4
+pandas==2.0.3
+scikit-learn==1.3.2
+docplex==2.30.251
+pyscipopt==6.2.1
+matplotlib==3.7.5
+# The CPLEX Python API (CPLEX 22.1.1) is installed from a full CPLEX
+# installation. See README.md.
