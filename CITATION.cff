@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Code and results of grid-aware long-term planning of electric vehicle charging stations with heterogeneous charging powers and vehicle-to-grid"
+authors:
+  - family-names: Turan
+    given-names: Veysel
+    affiliation: Gaziantep University
+  - family-names: Vural
+    given-names: Ahmet Mete
+    affiliation: Gaziantep University
+version: v1.0.0
+date-released: 2026-12-12
+doi: 10.5281/zenodo.25127029
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25127029
+    description: All versions (concept DOI)
+  - type: doi
+    value: 10.5281/zenodo.25127030
+    description: Version v1.0.0 used in the article
+repository-code: "https://github.com/veyselturangaun/EA_charge_optimization"
+license: MIT
+keywords:
+  - electric vehicle charging
+  - charging station planning
+  - vehicle-to-grid
+  - distribution network
+  - mixed-integer programming
+  - representative days
